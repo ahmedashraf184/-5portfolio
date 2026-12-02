@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Ashraf — UI/UX Designer Portfolio</title>
+  <meta name="description" content="Portfolio of Ahmed Ashraf Elmorsy, UI/UX Designer based in Mansoura, Egypt. Featuring AVIOR, DENTRA, and Rehlty case studies.">
+  <meta name="theme-color" content="#060913">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232563EB'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='24'%3EAA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    try {
+      var savedLang = localStorage.getItem('ahmed-portfolio-lang');
+      if (savedLang === 'ar') {
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </div>
+  <a class="skip-link" href="#mainContent" data-i18n="a11y.skip">Skip to main content</a>
+
+  <!-- Floating Capsule Navigation Bar -->
+  <header class="capsule-header">
+    <nav class="capsule-nav" id="capsuleNav" aria-label="Primary navigation" data-i18n-aria="a11y.nav">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span class="brand-text" data-config="name">Ahmed Ashraf</span>
+      </a>
+
+      <ul class="nav-links" id="desktopNavLinks">
+        <li><a href="#projects" class="nav-link" data-nav="projects" data-i18n="nav.work">Projects</a></li>
+        <li><a href="#about" class="nav-link" data-nav="about" data-i18n="nav.about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-nav="skills" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="#credentials" class="nav-link" data-nav="credentials" data-i18n="nav.credentials">Credentials</a></li>
+        <li><a href="#contact" class="nav-link" data-nav="contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language to Arabic">
+          <span class="lang-pill is-active" data-lang-opt="en">EN</span>
+          <span aria-hidden="true">/</span>
+          <span class="lang-pill" data-lang-opt="ar">عربي</span>
+        </button>
+
+        <a href="assets/documents/Ahmed-Ashraf-CV.pdf" download="Ahmed-Ashraf-CV.pdf" class="nav-cta" data-i18n="nav.cv">Download My CV</a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="#projects" data-i18n="nav.work">Projects</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#credentials" data-i18n="nav.credentials">Credentials</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+      <a href="assets/documents/Ahmed-Ashraf-CV.pdf" download="Ahmed-Ashraf-CV.pdf" class="btn btn-primary" data-i18n="nav.cv">Download My CV</a>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="hero-badge">
+            <span class="hero-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">UI/UX Designer · Mansoura, Egypt</span>
+          </div>
+
+          <p class="hero-name" data-config="fullName">Ahmed Ashraf Elmorsy</p>
+
+          <h1 class="hero-title">
+            <span data-i18n="hero.headlineLead">Crafting clear,</span>
+            <span class="text-accent" data-i18n="hero.headlineAccent">user-centered</span>
+            <span data-i18n="hero.headlineTail">web &amp; mobile experiences.</span>
+          </h1>
+
+          <p class="hero-summary" data-config="summary">
+            Junior UI/UX Designer with hands-on experience designing multiple web and mobile interfaces. Skilled in user research, wireframing, prototyping, and creating high-fidelity designs using Figma.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span data-i18n="hero.ctaWork">Explore Projects</span>
+              <svg class="flip-rtl" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12H19M19 12L13 6M19 12L13 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="assets/documents/Ahmed-Ashraf-CV.pdf" download="Ahmed-Ashraf-CV.pdf" class="btn btn-secondary" data-i18n="hero.ctaCv">Download My CV</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaContact">Get in Touch</a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <span class="stat-value" data-i18n="hero.statProjectsNum">04</span>
+              <span class="stat-label" data-i18n="hero.statProjectsLabel">Selected Projects</span>
+            </div>
+            <div class="stat-chip">
+              <span class="stat-value" data-i18n="hero.statTrainingNum">80h</span>
+              <span class="stat-label" data-i18n="hero.statTrainingLabel">UI/UX &amp; AI Training</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-portrait-card reveal" aria-label="Portrait of Ahmed Ashraf">
+          <div class="portrait-frame">
+            <img src="assets/images/ahmed-portrait.jpg" alt="Portrait of Ahmed Ashraf Elmorsy, UI/UX Designer" width="768" height="1024">
+            <div class="portrait-caption">
+              <div>
+                <strong data-i18n="hero.portraitCaptionName">Ahmed Ashraf</strong>
+                <span data-i18n="hero.portraitCaptionRole">UI/UX Designer</span>
+              </div>
+              <span data-config="location" class="eyebrow">Mansoura, Egypt</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Bento Grid Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow" data-i18n="projects.eyebrow">Selected Work</span>
+          <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+          <p class="section-subtitle" data-i18n="projects.subtitle">Web and mobile interface case studies designed with clarity, usability, and modern visual craft.</p>
+        </header>
+
+        <div class="bento-projects" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow" data-i18n="about.eyebrow">Profile &amp; Summary</span>
+          <h2 class="section-title" data-i18n="about.title">About Me</h2>
+        </header>
+
+        <div class="about-bento">
+          <div class="surface-card about-photo-card reveal">
+            <div class="about-photo-wrap">
+              <img src="assets/images/ahmed-portrait.jpg" alt="Ahmed Ashraf Elmorsy personal portrait" loading="lazy" width="768" height="1024">
+            </div>
+          </div>
+
+          <div class="surface-card about-info-card reveal">
+            <div>
+              <h3 class="about-name" data-config="fullName">Ahmed Ashraf Elmorsy</h3>
+              <p class="about-role" data-config="profession">UI/UX Designer</p>
+              <p class="about-summary" data-config="summary"></p>
+            </div>
+
+            <div class="about-meta-grid">
+              <div class="meta-box">
+                <span class="meta-box-label" data-i18n="about.locationLabel">Location</span>
+                <span class="meta-box-value" data-config="location">Mansoura, Egypt</span>
+              </div>
+              <div class="meta-box">
+                <span class="meta-box-label" data-i18n="about.languagesLabel">Languages</span>
+                <div class="meta-box-value lang-list" id="languagesList"></div>
+              </div>
+              <div class="meta-box">
+                <span class="meta-box-label" data-i18n="about.educationLabel">Education</span>
+                <span class="meta-box-value" id="aboutEducationBrief"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow" data-i18n="skills.eyebrow">Capabilities</span>
+          <h2 class="section-title" data-i18n="skills.title">Skills &amp; Toolset</h2>
+          <p class="section-subtitle" data-i18n="skills.subtitle">Core UX methodologies, UI systems, design software, and AI-assisted workflow tools.</p>
+        </header>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Certificate & Education Section -->
+    <section class="section" id="credentials">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow" data-i18n="credentials.eyebrow">Verified Training &amp; Education</span>
+          <h2 class="section-title" data-i18n="credentials.title">Certificate &amp; Education</h2>
+        </header>
+
+        <div class="credentials-grid">
+          <article class="surface-card credential-card reveal" id="certificateCard"></article>
+          <article class="surface-card credential-card reveal" id="educationCard"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & CV Download Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow" data-i18n="contact.eyebrow">Contact</span>
+          <h2 class="section-title" data-i18n="contact.title">Let's Connect</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle"></p>
+        </header>
+
+        <div class="contact-grid">
+          <div class="surface-card contact-card reveal">
+            <div class="contact-methods" id="contactMethods"></div>
+            <div class="socials-wrap">
+              <h3 data-i18n="contact.socialsLabel">Portfolio &amp; Social Profiles</h3>
+              <div class="social-links" id="contactSocials"></div>
+            </div>
+          </div>
+
+          <aside class="surface-card cv-card reveal">
+            <div>
+              <span class="eyebrow">PDF</span>
+              <h3 data-i18n="contact.cvCardTitle">Curriculum Vitae</h3>
+              <p data-i18n="contact.cvCardDesc">Download Ahmed Ashraf Elmorsy’s complete UI/UX Designer CV in PDF format.</p>
+            </div>
+            <a href="assets/documents/Ahmed-Ashraf-CV.pdf" download="Ahmed-Ashraf-CV.pdf" class="btn btn-primary" data-i18n="nav.cv">Download My CV</a>
+          </aside>
+        </div>
+
+        <article class="surface-card feedback-card reveal" id="feedbackSection">
+          <div class="feedback-header">
+            <span class="eyebrow" data-i18n="contact.formBadge">Direct Message &amp; Feedback</span>
+            <h3 class="feedback-title" data-i18n="contact.formTitle">Send a Message or Feedback</h3>
+            <p class="feedback-subtitle" data-i18n="contact.formSubtitle">Share your feedback on the portfolio or reach out with your details for a UI/UX project or collaboration.</p>
+          </div>
+
+          <form class="feedback-form" id="feedbackForm" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="visitorName" data-i18n="contact.nameLabel">Your Name</label>
+                <input type="text" id="visitorName" name="visitorName" required autocomplete="name" placeholder="Enter your name" data-i18n-placeholder="contact.namePlaceholder">
+              </div>
+
+              <div class="form-field">
+                <label for="visitorEmail" data-i18n="contact.emailFieldLabel">Your Email</label>
+                <input type="email" id="visitorEmail" name="visitorEmail" required autocomplete="email" placeholder="you@example.com" data-i18n-placeholder="contact.emailPlaceholder">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="visitorPhone" data-i18n="contact.phoneFieldLabel">Phone / WhatsApp (Optional)</label>
+                <input type="tel" id="visitorPhone" name="visitorPhone" autocomplete="tel" placeholder="+20 ..." data-i18n-placeholder="contact.phonePlaceholder">
+              </div>
+
+              <div class="form-field">
+                <label for="visitorTopic" data-i18n="contact.topicLabel">Message Type</label>
+                <select id="visitorTopic" name="visitorTopic">
+                  <option value="feedback" data-i18n="contact.topicFeedback">Portfolio / Design Feedback</option>
+                  <option value="project" data-i18n="contact.topicProject">Project Inquiry</option>
+                  <option value="collab" data-i18n="contact.topicCollab">Collaboration / Job Opportunity</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="visitorMessage" data-i18n="contact.messageLabel">Your Message or Feedback</label>
+              <textarea id="visitorMessage" name="visitorMessage" rows="4" required placeholder="Write your feedback or message here..." data-i18n-placeholder="contact.messagePlaceholder"></textarea>
+            </div>
+
+            <div class="form-status" id="feedbackStatus" role="status" aria-live="polite" hidden></div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" data-send-mode="email" data-i18n="contact.sendEmailBtn">Send via Email</button>
+              <button type="button" class="btn btn-secondary" id="sendWhatsappBtn" data-i18n="contact.sendWhatsappBtn">Send via WhatsApp</button>
+            </div>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong data-config="name">Ahmed Ashraf</strong>
+          <span data-i18n="footer.role">UI/UX Designer</span>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.quickNav">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="#projects" data-i18n="nav.work">Projects</a></li>
+            <li><a href="#about" data-i18n="nav.about">About</a></li>
+            <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="#credentials" data-i18n="nav.credentials">Credentials</a></li>
+            <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.socialTitle">Profiles</h4>
+          <ul class="footer-links" id="footerSocials"></ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Ahmed Ashraf. All Rights Reserved.</span>
+        <span data-config="location">Mansoura, Egypt</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Certificate Viewer Modal -->
+  <div class="modal-backdrop" id="certificateModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h3 id="certModalTitle" data-i18n="credentials.modalTitle">Xperience UI UX Design With AI Tools — Certificate</h3>
+        <button type="button" class="modal-close" id="closeCertModal" aria-label="Close certificate preview">&times;</button>
+      </div>
+      <div class="modal-body">
+        <iframe id="certPdfFrame" title="Xperience UI UX Design With AI Tools Certificate PDF" src="about:blank"></iframe>
+      </div>
+      <div class="modal-footer">
+        <a href="assets/documents/Ahmed-Ashraf-Xperience-Certificate.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-i18n="credentials.openNewTab">Open PDF in New Tab</a>
+        <a href="assets/documents/Ahmed-Ashraf-Xperience-Certificate.pdf" download="Ahmed-Ashraf-Xperience-Certificate.pdf" class="btn btn-primary" data-i18n="credentials.downloadCert">Download Certificate PDF</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

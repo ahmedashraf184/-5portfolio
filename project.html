@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study — Ahmed Ashraf</title>
+  <meta name="description" content="UI/UX Design Case Study by Ahmed Ashraf Elmorsy.">
+  <meta name="theme-color" content="#060913">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%232563EB'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FFFFFF' font-family='sans-serif' font-weight='700' font-size='24'%3EAA%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    try {
+      var savedLang = localStorage.getItem('ahmed-portfolio-lang');
+      if (savedLang === 'ar') {
+        document.documentElement.lang = 'ar';
+        document.documentElement.dir = 'rtl';
+      }
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress-bar" id="scrollProgress"></div>
+  </div>
+  <a class="skip-link" href="#caseStudyMain" data-i18n="a11y.skip">Skip to main content</a>
+
+  <header class="capsule-header">
+    <nav class="capsule-nav" id="capsuleNav" aria-label="Primary navigation" data-i18n-aria="a11y.nav">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">AA</span>
+        <span class="brand-text" data-config="name">Ahmed Ashraf</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html#projects" class="nav-link" data-i18n="nav.work">Projects</a></li>
+        <li><a href="index.html#about" class="nav-link" data-i18n="nav.about">About</a></li>
+        <li><a href="index.html#skills" class="nav-link" data-i18n="nav.skills">Skills</a></li>
+        <li><a href="index.html#credentials" class="nav-link" data-i18n="nav.credentials">Credentials</a></li>
+        <li><a href="index.html#contact" class="nav-link" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch language to Arabic">
+          <span class="lang-pill is-active" data-lang-opt="en">EN</span>
+          <span aria-hidden="true">/</span>
+          <span class="lang-pill" data-lang-opt="ar">عربي</span>
+        </button>
+
+        <a href="assets/documents/Ahmed-Ashraf-CV.pdf" download="Ahmed-Ashraf-CV.pdf" class="nav-cta" data-i18n="nav.cv">Download My CV</a>
+
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <a href="index.html#projects" data-i18n="nav.work">Projects</a>
+      <a href="index.html#about" data-i18n="nav.about">About</a>
+      <a href="index.html#skills" data-i18n="nav.skills">Skills</a>
+      <a href="index.html#credentials" data-i18n="nav.credentials">Credentials</a>
+      <a href="index.html#contact" data-i18n="nav.contact">Contact</a>
+      <a href="assets/documents/Ahmed-Ashraf-CV.pdf" download="Ahmed-Ashraf-CV.pdf" class="btn btn-primary" data-i18n="nav.cv">Download My CV</a>
+    </div>
+  </header>
+
+  <main id="caseStudyMain">
+    <div class="container" id="caseStudyContainer"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong data-config="name">Ahmed Ashraf</strong>
+          <span data-i18n="footer.role">UI/UX Designer</span>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.quickNav">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#projects" data-i18n="nav.work">Projects</a></li>
+            <li><a href="index.html#about" data-i18n="nav.about">About</a></li>
+            <li><a href="index.html#skills" data-i18n="nav.skills">Skills</a></li>
+            <li><a href="index.html#credentials" data-i18n="nav.credentials">Credentials</a></li>
+            <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footer.socialTitle">Profiles</h4>
+          <ul class="footer-links" id="footerSocials"></ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.copyright">© 2026 Ahmed Ashraf. All Rights Reserved.</span>
+        <span data-config="location">Mansoura, Egypt</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/project-details.js"></script>
+</body>
+</html>
