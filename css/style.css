@@ -763,6 +763,15 @@ html[lang="ar"] .hero-title {
   transform: scale(1.03);
 }
 
+/* AVIOR web cover: show the full image, sides filled with its own background color */
+.project-cover-wrap[href$="id=avior-web"] {
+  background: #12161a;
+}
+
+.project-cover-wrap[href$="id=avior-web"] img {
+  object-fit: contain;
+}
+
 .project-number {
   position: absolute;
   top: 14px;
