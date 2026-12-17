@@ -71,7 +71,7 @@ window.PORTFOLIO_PROJECTS = [
   {
     id: 'avior-web',
     number: '02',
-    cover: 'assets/projects/avior-web.jpg',
+    cover: 'assets/projects/avior-web.png',
     bentoSpan: 'bento-standard',
     aspect: '808 / 632',
     en: {
